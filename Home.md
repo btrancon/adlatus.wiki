@@ -5,4 +5,5 @@ Adlatus is a software for administration, communication and media support in pen
 The general [Introduction](Introduction) describes typical situations, traditional support material. and the potential for extended computer assistance. The [Stories](Stories) section collects illustrative use cases in narrative form. The [Glossary](Glossary) defines domain-specific terms. The [Diagram](Diagram) section collects graphical explorations of domain concepts.
 ## Design
 ### Targets
-The generic base system is by design useless without an extension that implements a specific rule system.  As proof of concept, we will offer a Pathfinder extension, a free rule system licensed under the OGL.
+The generic base system is by design useless without an extension that implements a specific rule system.  As proof of concept, we will offer a [Pathfinder](https://en.wikipedia.org/wiki/Pathfinder_Roleplaying_Game) extension, a free rule system licensed under the [https://en.wikipedia.org/wiki/Open_Game_License](OGL).
+
