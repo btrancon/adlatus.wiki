@@ -9,3 +9,5 @@
 ## Skill Checker
 ## Item Database With Catalog Templates, Autonomous PC Transactions
 ## Rule Database: Browsing vs. Automatic Application
+## Timeline With PC Logging & Statistics, Future Event Scheduling
+## Notepad 
